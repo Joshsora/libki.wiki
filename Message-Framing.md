@@ -6,3 +6,5 @@ KingsIsle Networking Protocol (KINP) uses a hybrid delimited/length-prefixed app
 | startSignal | USHRT        | Always 0xF00D. Indicates the start of a message. |
 | length      | USHRT        | The length of the message data.                  |
 | data        | UBYT[length] | The message data.                                |
+
+***Note**: This same structure is used regardless of the underlying transport protocol (TCP/UDP).*
