@@ -28,4 +28,4 @@
 [kinp-message-structure]: https://github.com/Joshsora/libki/wiki/Message-Structure
 [kinp-control-session-offer]: https://github.com/Joshsora/libki/wiki/Session-Offer
 [kinp-control-session-accept]: https://github.com/Joshsora/libki/wiki/Session-Accept
-[kinp-control-keep-alive]: https://github.com/Joshsora/libki/wiki/Keep-Alive
+[kinp-control-keep-alive]: https://github.com/Joshsora/libki/wiki/Keep-Alive-and-Keep-Alive-Response
