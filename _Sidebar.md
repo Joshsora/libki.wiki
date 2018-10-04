@@ -15,8 +15,8 @@
         2. [Session Accept][kinp-control-session-accept]
         3. [Keep Alive][kinp-control-keep-alive]
     5. DML Messages
-        1. *Message Modules*
-        2. *Binary Structure*
+        1. [Message Modules][kinp-dml-message-modules]
+        2. [Binary Structure][kinp-dml-message-structure]
 
 [dml-introduction]: https://github.com/Joshsora/libki/wiki/What-is-DML%3F
 [dml-syntax]: https://github.com/Joshsora/libki/wiki/DML-Syntax
@@ -29,3 +29,5 @@
 [kinp-control-session-offer]: https://github.com/Joshsora/libki/wiki/Session-Offer
 [kinp-control-session-accept]: https://github.com/Joshsora/libki/wiki/Session-Accept
 [kinp-control-keep-alive]: https://github.com/Joshsora/libki/wiki/Keep-Alive-and-Keep-Alive-Response
+[kinp-dml-message-modules]: https://github.com/Joshsora/libki/wiki/Message-Modules
+[kinp-dml-message-structure]: https://github.com/Joshsora/libki/wiki/DML-Message-Structure
