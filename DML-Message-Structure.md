@@ -25,8 +25,8 @@ With the `ServiceID` 0x0A, and the `MessageType` 0x21, a binary representation m
 ```
 
 With the values:  
-`serviceId`: 10 (0x0A)  
-`messageType`: 33 (0x21)  
-`length`: 21 (0x15)  
+`serviceId`: 10 (0A)  
+`messageType`: 33 (21)  
+`length`: 21 (15 00)  
 `Name`: "Joshsora" (08 00 4A 6F 73 68 73 6F 72 61)  
 `Message`: "Hello" (05 00 48 65 6C 6C 6F)  
