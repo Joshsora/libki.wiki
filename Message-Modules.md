@@ -59,4 +59,8 @@ This is the `BaseMessages.xml` file from both Wizard101 and Pirate101.
 
 In this example, two messages are defined: `MSG_PING` and `MSG_PING_RSP`. These are two simple messages without any fields. The message service itself is also given metadata via `_ProtocolInfo`.
 
+The message service is given the ID 1 via the `ServiceID` field in the `_ProtocolInfo` record, as well as a `ProtocolType`, `ProtocolVersion`, and `ProtocolDescription`.
+
+The two messages that are defined, `MSG_PING`, and `MSG_PING_RSP`, are given the message types 1 and 2 respectively, however, this value is not given by the `_MsgType` value; this is a legacy field that is ignored entirely. The values 1 and 2 are calculated based on an alphabetical ordering of the `_MsgName` field because `_MsgOrder` is not specified.
+
 [dml-record]: https://github.com/Joshsora/libki/wiki/DML-Syntax
